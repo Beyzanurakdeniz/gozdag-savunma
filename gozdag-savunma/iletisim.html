@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GÖZ-DAĞ Savunma Teknolojileri | İletişim</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container navbar">
+      <a href="index.html" class="logo">
+        <img src="images/logo.png" alt="GÖZ-DAĞ logosu" class="logo-mark">
+        <span class="logo-text">
+          <strong>GÖZ-DAĞ</strong>
+          <span>SAVUNMA TEKNOLOJİLERİ</span>
+        </span>
+      </a>
+
+      <input type="checkbox" id="menu-toggle" class="menu-toggle">
+      <label for="menu-toggle" class="menu-btn" aria-label="Menüyü aç">&#9776;</label>
+
+      <ul class="nav-links">
+        <li><a href="index.html">Ana Sayfa</a></li>
+        <li><a href="hakkimizda.html">Hakkımızda</a></li>
+        <li><a href="sistemler.html">Araçlar</a></li>
+        <li><a href="teknoloji.html">Teknoloji &amp; Ar-Ge</a></li>
+        <li><a href="kariyer.html">Kariyer</a></li>
+        <li><a href="tedarik.html">Tedarik</a></li>
+        <li><a href="iletisim.html" class="active">İletişim</a></li>
+      </ul>
+      <input type="checkbox" id="arama-ac" class="arama-toggle">
+   <label for="arama-ac" class="arama-btn" aria-label="Arama aç">
+     <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"></circle><line x1="20" y1="20" x2="16.2" y2="16.2"></line></svg>
+   </label>
+   <div class="arama-panel">
+     <form action="sistemler.html" class="arama-form">
+       <input type="search" class="arama-input" placeholder="Araç, sistem veya sayfa ara... (ör. MK-II, BİLGE-EDGE)">
+       <button type="submit" class="btn btn-primary btn-sm">Ara</button>
+       <label for="arama-ac" class="arama-kapat" aria-label="Kapat">&times;</label>
+     </form>
+     <div class="arama-etiketler">
+       <span>Hızlı erişim:</span>
+       <a href="sistemler.html#mk2">MK-II 6x6</a>
+       <a href="sistemler.html#siper">SİPER 8x8</a>
+       <a href="sistemler.html#kale">KALE</a>
+       <a href="sistemler.html#ika-x">İKA-X</a>
+       <a href="teknoloji.html#bilge-edge">BİLGE-EDGE</a>
+       <a href="tedarik.html">Tedarik</a>
+     </div>
+   </div>
+
+   <div class="lang-switch" aria-label="Dil seçimi">
+        <a href="iletisim.html" class="active">TR</a>
+        <span>|</span>
+        <a href="iletisim-en.html">EN</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <p class="breadcrumb"><a href="index.html">Ana Sayfa</a> / İletişim</p>
+        <h1>İletişim ve Başvuru</h1>
+        <p>
+          Platformlarımız hakkında teknik bilgi almak, iş birliği talebinde bulunmak ya da
+          staj ve kariyer başvurunuzu iletmek için formu doldurabilirsiniz.
+        </p>
+      </div>
+    </section>
+    <section class="section">
+      <div class="container contact-grid">
+        <aside class="info-card">
+          <h2>Kurumsal İletişim</h2>
+          <p style="color: var(--metin-ikincil); font-size: 14.5px; margin-top: 8px;">
+            Talepleriniz ilgili mühendislik veya insan kaynakları ekibimize yönlendirilir.
+          </p>
+
+          <ul class="info-list">
+            <li>
+              <strong>Adres</strong>
+              <span>Teknoloji Geliştirme Bölgesi, İstanbul</span>
+            </li>
+            <li>
+              <strong>E-posta</strong>
+              <span><a href="mailto:iletisim@gozdagsavunma.com.tr">iletisim@gozdagsavunma.com.tr</a></span>
+            </li>
+            <li>
+              <strong>Telefon</strong>
+              <span><a href="tel:+902120000000">+90 (212) 000 00 00</a></span>
+            </li>
+            <li>
+              <strong>Çalışma Saatleri</strong>
+              <span>Hafta içi 08:30 &ndash; 17:30</span>
+            </li>
+            <li>
+              <strong>Bölümler</strong>
+              <span>Proje &amp; Teknik Bilgi &bull; Staj ve Kariyer &bull; Ar-Ge İş Birliği</span>
+            </li>
+          </ul>
+        </aside>
+        <div class="form-card">
+          <h2>Mesaj ve Başvuru Formu</h2>
+          <p style="color: var(--metin-ikincil); font-size: 14.5px; margin-top: 8px;">
+            Yıldızlı (<strong>*</strong>) alanların doldurulması zorunludur.
+          </p>
+
+          <form action="#" method="post" class="form-grid">
+            <div class="form-group">
+              <label for="adsoyad">Ad Soyad *</label>
+              <input type="text" id="adsoyad" name="adsoyad" placeholder="Adınız ve soyadınız" required>
+            </div>
+            <div class="form-group">
+              <label for="eposta">E-posta Adresi *</label>
+              <input type="email" id="eposta" name="eposta" placeholder="ornek@eposta.com" required>
+            </div>
+            <div class="form-group">
+              <label for="telefon">Telefon Numarası</label>
+              <input type="tel" id="telefon" name="telefon" placeholder="05XX XXX XX XX">
+            </div>
+            <div class="form-group">
+              <label for="tarih">Tercih Edilen Görüşme Tarihi</label>
+              <input type="date" id="tarih" name="tarih">
+            </div>
+            <div class="form-group form-full">
+              <label for="konu">İletişim Konusu *</label>
+              <select id="konu" name="konu" required>
+                <option value="">Bir konu seçiniz...</option>
+                <option value="genel">Genel Bilgi</option>
+                <option value="araclar">Kara Araçları Teknik Bilgi (MK-II, SİPER, KALE, İKA-X)</option>
+                <option value="teknoloji">BİLGE-EDGE ve GÖZ-SIM Demo Talebi</option>
+                <option value="kariyer">İş veya Staj Başvurusu</option>
+                <option value="isbirligi">İş Birliği ve Tedarik</option>
+                <option value="diger">Diğer</option>
+            </select>
+            </div>
+            <fieldset class="form-fieldset form-full">
+              <legend class="form-legend">Başvuru / İletişim Türü *</legend>
+              <div class="radio-group">
+                <label class="check-label">
+                  <input type="radio" name="tur" value="bireysel" required>
+                  Bireysel
+                </label>
+                <label class="check-label">
+                  <input type="radio" name="tur" value="kurumsal">
+                  Kurumsal
+                </label>
+                <label class="check-label">
+                  <input type="radio" name="tur" value="ogrenci">
+                  Öğrenci / Staj
+                </label>
+              </div>
+            </fieldset>
+            <div class="form-group form-full">
+              <label for="dosya">Özgeçmiş veya Teknik Belge (İsteğe bağlı)</label>
+              <input type="file" id="dosya" name="dosya" accept=".pdf,.doc,.docx">
+            </div>
+            <div class="form-group form-full">
+              <label for="mesaj">Mesajınız *</label>
+              <textarea id="mesaj" name="mesaj" rows="5" placeholder="Talebinizi, ilgilendiğiniz sistemi veya pozisyonu kısaca yazınız..." required></textarea>
+            </div>
+            <div class="form-group form-full">
+              <label class="check-label">
+                <input type="checkbox" id="onay" name="onay" required>
+                Paylaştığım bilgilerin iletişim amacıyla değerlendirilmesini onaylıyorum. *
+              </label>
+            </div>
+            <div class="form-actions form-full">
+              <button type="submit" class="btn btn-primary">Talebi Gönder</button>
+              <button type="reset" class="btn btn-outline">Formu Temizle</button>
+            </div>
+          </form>
+        </div>
+
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <a href="index.html" class="logo">
+            <img src="images/logo.png" alt="GÖZ-DAĞ logosu" class="logo-mark">
+            <span class="logo-text">
+              <strong>GÖZ-DAĞ</strong>
+              <span>SAVUNMA TEKNOLOJİLERİ</span>
+            </span>
+          </a>
+          <p>
+            Yerli mühendislik gücüyle zırhlı kara platformları, otonom sistemler ve
+            çevrimdışı yapay zekâ çözümleri geliştiren savunma teknolojileri kuruluşu.
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h4>Hızlı Menü</h4>
+          <ul>
+            <li><a href="index.html">Ana Sayfa</a></li>
+            <li><a href="hakkimizda.html">Hakkımızda</a></li>
+            <li><a href="sistemler.html">Araçlar</a></li>
+            <li><a href="teknoloji.html">Teknoloji &amp; Ar-Ge</a></li>
+            <li><a href="kariyer.html">Kariyer</a></li>
+            <li><a href="tedarik.html">Tedarik</a></li><li><a href="iletisim.html">İletişim</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Platformlar</h4>
+          <ul>
+            <li><a href="sistemler.html#mk2">MK-II 6x6</a></li>
+            <li><a href="sistemler.html#siper">SİPER 8x8</a></li>
+            <li><a href="sistemler.html">KALE Paletli</a></li>
+            <li><a href="sistemler.html#ika-x">İKA-X</a></li>
+            <li><a href="teknoloji.html#bilge-edge">BİLGE-EDGE</a></li>
+            <li><a href="teknoloji.html">GÖZ-SIM</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>İletişim</h4>
+          <ul>
+            <li><a href="iletisim.html">Teknoloji Geliştirme Bölgesi, İstanbul</a></li>
+            <li><a href="mailto:iletisim@gozdagsavunma.com.tr">iletisim@gozdagsavunma.com.tr</a></li>
+            <li><a href="tel:+902120000000">+90 (212) 000 00 00</a></li>
+       </ul>
+       <div class="footer-social-wrap">
+         <span class="footer-social-title">Bizi Takip Edin</span>
+         <div class="footer-social">
+           <a href="https://linkedin.com" target="_blank" rel="noopener" class="social-link" aria-label="LinkedIn">
+             <svg viewBox="0 0 24 24"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/></svg>
+           </a>
+           <a href="https://x.com" target="_blank" rel="noopener" class="social-link" aria-label="X">
+             <svg viewBox="0 0 24 24"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+           </a>
+           <a href="https://instagram.com" target="_blank" rel="noopener" class="social-link" aria-label="Instagram">
+             <svg viewBox="0 0 24 24"><path d="M7.8 2h8.4C19.4 2 22 4.6 22 7.8v8.4a5.8 5.8 0 0 1-5.8 5.8H7.8C4.6 22 2 19.4 2 16.2V7.8A5.8 5.8 0 0 1 7.8 2m-.2 2A3.6 3.6 0 0 0 4 7.6v8.8C4 18.39 5.61 20 7.6 20h8.8a3.6 3.6 0 0 0 3.6-3.6V7.6C20 5.61 18.39 4 16.4 4H7.6m9.65 1.5a1.25 1.25 0 0 1 1.25 1.25A1.25 1.25 0 0 1 17.25 8 1.25 1.25 0 0 1 16 6.75a1.25 1.25 0 0 1 1.25-1.25M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3z"/></svg>
+           </a>
+           <a href="https://youtube.com" target="_blank" rel="noopener" class="social-link" aria-label="YouTube">
+             <svg viewBox="0 0 24 24"><path d="M10 15l5.19-3L10 9v6m11.56-7.83c.13.47.22 1.1.28 1.9.07.8.1 1.49.1 2.09L22 12c0 2.19-.16 3.8-.44 4.83-.25.9-.83 1.48-1.73 1.73-.47.13-1.33.22-2.65.28-1.3.07-2.49.1-3.59.1L12 19c-4.19 0-6.8-.16-7.83-.44-.9-.25-1.48-.83-1.73-1.73-.13-.47-.22-1.1-.28-1.9-.07-.8-.1-1.49-.1-2.09L2 12c0-2.19.16-3.8.44-4.83.25-.9.83-1.48 1.73-1.73.47-.13 1.33-.22 2.65-.28 1.3-.07 2.49-.1 3.59-.1L12 5c4.19 0 6.8.16 7.83.44.9.25 1.48.83 1.73 1.73z"/></svg>
+           </a>
+         </div>
+       </div>
+       <ul style="display:none;">
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>&copy; 2026 GÖZ-DAĞ Savunma Teknolojileri. Tüm hakları saklıdır.</span>
+        
+      </div>
+    </div>
+  </footer>
+
+<a href="#" class="yukari-cik" aria-label="Yukarı çık">&#8593;</a>
+<script src="js/arama.js"></script>
+</html>

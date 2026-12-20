@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GÖZ-DAĞ Savunma Teknolojileri | Ana Sayfa</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<script>
+  document.addEventListener('DOMContentLoaded', function () {
+    var kutu = document.querySelector('.cerez-kutu');
+    var togglelar = document.querySelectorAll('.cerez-toggle');
+    var butonlar = document.querySelectorAll('.cerez-butonlar label, .cerez-butonlar button');
+
+    if (!kutu) {
+      console.warn('Çerez kutusu (.cerez-kutu) bulunamadı.');
+      return;
+    }
+
+    function kapaliMi() {
+      try {
+        if (localStorage.getItem('gozdag_cerez') === 'kapatildi') return true;
+      } catch (e) {}
+      try {
+        if (sessionStorage.getItem('gozdag_cerez') === 'kapatildi') return true;
+      } catch (e) {}
+      return window.name.indexOf('gozdag_cerez_ok') !== -1;
+    }
+
+    function kapatmaKaydet() {
+      try {
+        localStorage.setItem('gozdag_cerez', 'kapatildi');
+      } catch (e) {
+        console.warn('localStorage engellendi:', e);
+      }
+      try {
+        sessionStorage.setItem('gozdag_cerez', 'kapatildi');
+      } catch (e) {}
+      if (window.name.indexOf('gozdag_cerez_ok') === -1) {
+        window.name += ' gozdag_cerez_ok';
+      }
+    }
+
+    if (kapaliMi()) {
+      togglelar.forEach(function (t) { t.checked = true; });
+      kutu.style.display = 'none';
+      return;
+    }
+
+    togglelar.forEach(function (t) {
+      t.addEventListener('change', function () {
+        if (t.checked) kapatmaKaydet();
+      });
+    });
+
+    butonlar.forEach(function (b) {
+      b.addEventListener('click', kapatmaKaydet);
+    });
+  });
+</script>
+<body>
+  <header class="site-header">
+    <div class="container navbar">
+      <a href="index.html" class="logo">
+        <img src="images/logo.png" alt="GÖZ-DAĞ logosu" class="logo-mark">
+        <span class="logo-text">
+          <strong>GÖZ-DAĞ</strong>
+          <span>SAVUNMA TEKNOLOJİLERİ</span>
+        </span>
+      </a>
+
+      <input type="checkbox" id="menu-toggle" class="menu-toggle">
+      <label for="menu-toggle" class="menu-btn" aria-label="Menüyü aç">&#9776;</label>
+
+      <ul class="nav-links">
+        <li><a href="index.html" class="active">Ana Sayfa</a></li>
+        <li><a href="hakkimizda.html">Hakkımızda</a></li>
+        <li><a href="sistemler.html">Araçlar</a></li>
+        <li><a href="teknoloji.html">Teknoloji &amp; Ar-Ge</a></li>
+        <li><a href="kariyer.html">Kariyer</a></li>
+        <li><a href="tedarik.html">Tedarik</a></li><li><a href="iletisim.html">İletişim</a></li>
+      </ul>
+      <input type="checkbox" id="arama-ac" class="arama-toggle">
+   <label for="arama-ac" class="arama-btn" aria-label="Arama aç">
+     <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"></circle><line x1="20" y1="20" x2="16.2" y2="16.2"></line></svg>
+   </label>
+   <div class="arama-panel">
+     <form action="sistemler.html" class="arama-form">
+       <input type="search" class="arama-input" placeholder="Araç, sistem veya sayfa ara... (ör. MK-II, BİLGE-EDGE)">
+       <button type="submit" class="btn btn-primary btn-sm">Ara</button>
+       <label for="arama-ac" class="arama-kapat" aria-label="Kapat">&times;</label>
+     </form>
+     <div class="arama-etiketler">
+       <span>Hızlı erişim:</span>
+       <a href="sistemler.html#mk2">MK-II 6x6</a>
+       <a href="sistemler.html#siper">SİPER 8x8</a>
+       <a href="sistemler.html#kale">KALE</a>
+       <a href="sistemler.html#ika-x">İKA-X</a>
+       <a href="teknoloji.html#bilge-edge">BİLGE-EDGE</a>
+       <a href="tedarik.html">Tedarik</a>
+     </div>
+   </div>
+
+   <div class="lang-switch" aria-label="Dil seçimi">
+        <a href="index.html" class="active">TR</a>
+        <span>|</span>
+        <a href="index-en.html">EN</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <img src="images/hero-arac.jpeg" alt="GÖZ-dAĞ Savunma Teknolojileri zırhlı kara platformu" class="hero-bg">
+      <div class="hero-overlay"></div>
+      <div class="container hero-content">
+        <span class="hero-badge">YERLİ VE MİLLİ SAVUNMA MİMARİSİ</span>
+        <h1>Sahadaki Güç, Kesintisiz Çevrimdışı Zeka.</h1>
+        <p>
+          Türk Silahlı Kuvvetleri için geliştirdiğimiz yeni nesil zırhlı kara platformları
+          ve bağlantısız çalışan yapay zekâ sistemleriyle her arazi koşulunda tam durumsal farkındalık.
+        </p>
+        <div class="hero-actions">
+          <a href="sistemler.html" class="btn btn-primary">Araçları İncele</a>
+          <a href="teknoloji.html" class="btn btn-outline">Teknolojimizi Keşfet</a>
+        </div>
+      </div>
+    </section>
+    <section class="stats-bar">
+      <div class="container stats-grid">
+        <div class="stat-item">
+          <strong>6+</strong>
+          <span>Özgün Platform ve Sistem</span>
+        </div>
+        <div class="stat-item">
+          <strong>%100</strong>
+          <span>Çevrimdışı AI Çalışma</span>
+        </div>
+        <div class="stat-item">
+          <strong>6x6 / 8x8</strong>
+          <span>Modüler Zırhlı Mimari</span>
+        </div>
+        <div class="stat-item">
+          <strong>7/24</strong>
+          <span>Zorlu Arazi Dayanıklılığı</span>
+        </div>
+      </div>
+    </section>
+    <section class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">Zırhlı Platformlar</span>
+          <h2 class="section-title">Öne Çıkan Kara Araçlarımız</h2>
+          <p class="section-desc">
+            Yüksek balistik koruma, üstün hareket kabiliyeti ve akıllı görev sistemleriyle
+            donatılmış modüler savunma araçları.
+          </p>
+        </div>
+
+        <div class="grid-3">
+          <article class="card">
+            <div class="card-img-wrap">
+              <img src="images/mk2-6x6.jpeg" alt="MK-II 6x6 zırhlı taktik araç" class="card-img">
+              <span class="card-badge">6x6 Taktik</span>
+            </div>
+            <div class="card-body">
+              <h3>MK-II 6x6</h3>
+              <p>
+                Zorlu dağlık ve engebeli arazide yüksek manevra kabiliyeti sunan çok amaçlı
+                zırhlı muharebe ve keşif platformu.
+              </p>
+              <a href="sistemler.html" class="card-link">Teknik Detaylar <span>&rarr;</span></a>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-img-wrap">
+              <img src="images/siper-8x8.jpeg" alt="SİPER 8x8 ağır zırhlı araç" class="card-img">
+              <span class="card-badge">8x8 Ağır Sınıf</span>
+            </div>
+            <div class="card-body">
+              <h3>SİPER 8x8</h3>
+              <p>
+                Yüksek taşıma kapasitesi ve modüler kule altyapısıyla birliklerin ateş desteği
+                ve personel koruma gücü.
+              </p>
+              <a href="sistemler.html" class="card-link">Teknik Detaylar <span>&rarr;</span></a>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-img-wrap">
+              <img src="images/kale-paletli.jpeg" alt="KALE paletli zırhlı araç" class="card-img">
+              <span class="card-badge">Paletli</span>
+            </div>
+            <div class="card-body">
+              <h3>KALE</h3>
+              <p>
+                Kar, çamur ve derin arazi engellerini kesintisiz aşan yüksek korumalı
+                yeni nesil paletli muharebe aracı.
+              </p>
+              <a href="sistemler.html" class="card-link">Teknik Detaylar <span>&rarr;</span></a>
+            </div>
+          </article>
+        </div>
+
+        <div class="section-center-btn">
+          <a href="sistemler.html" class="btn btn-olive">Tüm Araçları ve Karşılaştırma Tablosunu Gör</a>
+        </div>
+      </div>
+    </section>
+    <section class="section section-olive">
+      <div class="container split-section">
+        <div class="split-media split-media-wide">
+          <img src="images/bilge-edge.jpeg" alt="BİLGE-EDGE çevrimdışı yapay zekâ sistemi">
+        </div>
+        <div class="split-content">
+          <span class="section-kicker">Akıllı Savunma Altyapısı</span>
+          <h2>BİLGE-EDGE ile İnternetsiz Karar Desteği</h2>
+          <p>
+            Elektronik harp ve sinyal kesintisi altında bile görevini sürdüren yerli
+            uç yapay zekâ mimarimiz, araç içi sensörlerden gelen verileri anlık olarak işleyerek
+            kestirimci bakım ve tehdit analizi sunar.
+          </p>
+          <div class="feature-tags">
+            <div class="feature-tag">
+              <strong>Çevrimdışı AI</strong>
+              <span>Dış bağlantıya ihtiyaç duymaz</span>
+            </div>
+            <div class="feature-tag">
+              <strong>GÖZ-SIM</strong>
+              <span>Sanal saha doğrulama ve test</span>
+            </div>
+          </div>
+          <a href="teknoloji.html" class="btn btn-primary">Teknoloji &amp; Ar-Ge Sayfasına Git</a>
+        </div>
+      </div>
+    </section>
+    <section class="ataturk-band">
+      <div class="container ataturk-inner">
+        <p class="ataturk-quote">&ldquo;Hattı müdafaa yoktur,sathı müdafaa vardır.O satıh bütün vatandır.&rdquo;</p>
+        <img src="images/ataturk-imza.png" alt="Mustafa Kemal Atatürk imzası" class="ataturk-imza">
+        <span class="ataturk-author">Mustafa Kemal Atatürk</span>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <a href="index.html" class="logo">
+            <img src="images/logo.png" alt="GÖZ-DAĞ logosu" class="logo-mark">
+            <span class="logo-text">
+              <strong>GÖZ-DAĞ</strong>
+              <span>SAVUNMA TEKNOLOJİLERİ</span>
+            </span>
+          </a>
+          <p>
+            Yerli mühendislik gücüyle zırhlı kara platformları, otonom sistemler ve
+            çevrimdışı yapay zekâ çözümleri geliştiren savunma teknolojileri kuruluşu.
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h4>Hızlı Menü</h4>
+          <ul>
+            <li><a href="index.html">Ana Sayfa</a></li>
+            <li><a href="hakkimizda.html">Hakkımızda</a></li>
+            <li><a href="sistemler.html">Araçlar</a></li>
+            <li><a href="teknoloji.html">Teknoloji &amp; Ar-Ge</a></li>
+            <li><a href="kariyer.html">Kariyer</a></li>
+            <li><a href="tedarik.html">Tedarik</a></li><li><a href="iletisim.html">İletişim</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Platformlar</h4>
+          <ul>
+            <li><a href="sistemler.html#mk2">MK-II 6x6</a></li>
+            <li><a href="sistemler.html#siper">SİPER 8x8</a></li>
+            <li><a href="sistemler.html">KALE Paletli</a></li>
+            <li><a href="sistemler.html#ika-x">İKA-X</a></li>
+            <li><a href="teknoloji.html#bilge-edge">BİLGE-EDGE</a></li>
+            <li><a href="teknoloji.html">GÖZ-SIM</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>İletişim</h4>
+          <ul>
+            <li><a href="iletisim.html">Teknoloji Geliştirme Bölgesi, İstanbul</a></li>
+            <li><a href="mailto:iletisim@gozdagsavunma.com.tr">iletisim@gozdagsavunma.com.tr</a></li>
+            <li><a href="tel:+902120000000">+90 (212) 000 00 00</a></li>
+       </ul>
+       <div class="footer-social-wrap">
+         <span class="footer-social-title">Bizi Takip Edin</span>
+         <div class="footer-social">
+           <a href="https://linkedin.com" target="_blank" rel="noopener" class="social-link" aria-label="LinkedIn">
+             <svg viewBox="0 0 24 24"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/></svg>
+           </a>
+           <a href="https://x.com" target="_blank" rel="noopener" class="social-link" aria-label="X">
+             <svg viewBox="0 0 24 24"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+           </a>
+           <a href="https://instagram.com" target="_blank" rel="noopener" class="social-link" aria-label="Instagram">
+             <svg viewBox="0 0 24 24"><path d="M7.8 2h8.4C19.4 2 22 4.6 22 7.8v8.4a5.8 5.8 0 0 1-5.8 5.8H7.8C4.6 22 2 19.4 2 16.2V7.8A5.8 5.8 0 0 1 7.8 2m-.2 2A3.6 3.6 0 0 0 4 7.6v8.8C4 18.39 5.61 20 7.6 20h8.8a3.6 3.6 0 0 0 3.6-3.6V7.6C20 5.61 18.39 4 16.4 4H7.6m9.65 1.5a1.25 1.25 0 0 1 1.25 1.25A1.25 1.25 0 0 1 17.25 8 1.25 1.25 0 0 1 16 6.75a1.25 1.25 0 0 1 1.25-1.25M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3z"/></svg>
+           </a>
+           <a href="https://youtube.com" target="_blank" rel="noopener" class="social-link" aria-label="YouTube">
+             <svg viewBox="0 0 24 24"><path d="M10 15l5.19-3L10 9v6m11.56-7.83c.13.47.22 1.1.28 1.9.07.8.1 1.49.1 2.09L22 12c0 2.19-.16 3.8-.44 4.83-.25.9-.83 1.48-1.73 1.73-.47.13-1.33.22-2.65.28-1.3.07-2.49.1-3.59.1L12 19c-4.19 0-6.8-.16-7.83-.44-.9-.25-1.48-.83-1.73-1.73-.13-.47-.22-1.1-.28-1.9-.07-.8-.1-1.49-.1-2.09L2 12c0-2.19.16-3.8.44-4.83.25-.9.83-1.48 1.73-1.73.47-.13 1.33-.22 2.65-.28 1.3-.07 2.49-.1 3.59-.1L12 5c4.19 0 6.8.16 7.83.44.9.25 1.48.83 1.73 1.73z"/></svg>
+           </a>
+         </div>
+       </div>
+       <ul style="display:none;">
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>&copy; 2026 GÖZ-DAĞ Savunma Teknolojileri. Tüm hakları saklıdır.</span>
+        
+      </div>
+    </div>
+  </footer>
+  <input type="checkbox" id="cerez-kapat" class="cerez-toggle">
+  <div class="cerez-kutu" role="dialog" aria-label="Çerez bildirimi">
+    <div class="cerez-icerik">
+      <div class="cerez-metin">
+        <strong>Çerez Tercihleri</strong>
+        <p>
+          GÖZ-DAĞ Savunma Teknolojileri olarak site performansını ve kullanıcı deneyimini
+          iyileştirmek için çerezlerden yararlanıyoruz.
+        </p>
+      </div>
+      <div class="cerez-butonlar">
+        <label for="cerez-kapat" class="btn btn-primary btn-sm">Kabul Et</label>
+        <label for="cerez-kapat" class="btn btn-outline btn-sm">Reddet</label>
+      </div>
+    </div>
+  </div>
+<a href="#" class="yukari-cik" aria-label="Yukarı çık">&#8593;</a>
+<script src="js/arama.js"></script>
+</html>

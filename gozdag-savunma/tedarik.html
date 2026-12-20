@@ -1,0 +1,532 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GÖZ-DAĞ Savunma Teknolojileri | Yerlilik &amp; Tedarik</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container navbar">
+      <a href="index.html" class="logo">
+        <img src="images/logo.png" alt="GÖZ-DAĞ logosu" class="logo-mark">
+        <span class="logo-text">
+          <strong>GÖZ-DAĞ</strong>
+          <span>SAVUNMA TEKNOLOJİLERİ</span>
+        </span>
+      </a>
+
+      <input type="checkbox" id="menu-toggle" class="menu-toggle">
+      <label for="menu-toggle" class="menu-btn" aria-label="Menüyü aç">&#9776;</label>
+
+      <ul class="nav-links">
+        <li><a href="index.html">Ana Sayfa</a></li>
+        <li><a href="hakkimizda.html">Hakkımızda</a></li>
+        <li><a href="sistemler.html">Araçlar</a></li>
+        <li><a href="teknoloji.html">Teknoloji &amp; Ar-Ge</a></li>
+        <li><a href="kariyer.html">Kariyer</a></li>
+        <li><a href="tedarik.html" class="active">Tedarik</a></li>
+        <li><a href="iletisim.html">İletişim</a></li>
+      </ul>
+      <input type="checkbox" id="arama-ac" class="arama-toggle">
+   <label for="arama-ac" class="arama-btn" aria-label="Arama aç">
+     <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"></circle><line x1="20" y1="20" x2="16.2" y2="16.2"></line></svg>
+   </label>
+   <div class="arama-panel">
+     <form action="sistemler.html" class="arama-form">
+       <input type="search" class="arama-input" placeholder="Araç, sistem veya sayfa ara... (ör. MK-II, BİLGE-EDGE)">
+       <button type="submit" class="btn btn-primary btn-sm">Ara</button>
+       <label for="arama-ac" class="arama-kapat" aria-label="Kapat">&times;</label>
+     </form>
+     <div class="arama-etiketler">
+       <span>Hızlı erişim:</span>
+       <a href="sistemler.html#mk2">MK-II 6x6</a>
+       <a href="sistemler.html#siper">SİPER 8x8</a>
+       <a href="sistemler.html#kale">KALE</a>
+       <a href="sistemler.html#ika-x">İKA-X</a>
+       <a href="teknoloji.html#bilge-edge">BİLGE-EDGE</a>
+       <a href="tedarik.html">Tedarik</a>
+     </div>
+   </div>
+
+   <div class="lang-switch" aria-label="Dil seçimi">
+        <a href="tedarik.html" class="active">TR</a>
+        <span>|</span>
+        <a href="tedarik-en.html">EN</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <p class="breadcrumb"><a href="index.html">Ana Sayfa</a> / Yerlilik &amp; Tedarik</p>
+        <h1>Yerlilik ve Tedarik Ekosistemi</h1>
+        <p>
+          Dışa bağımlılığı en aza indiren güçlü yerli tedarik ağımızla; KOBİ'lerden üniversite
+          laboratuvarlarına uzanan sürdürülebilir bir üretim ekosistemi kuruyoruz.
+        </p>
+      </div>
+    </section>
+    <section class="stats-bar">
+      <div class="container stats-grid">
+        <div class="stat-item">
+          <strong>140+</strong>
+          <span>Yerli Tedarikçi &amp; Ortak</span>
+        </div>
+        <div class="stat-item">
+          <strong>18 İl</strong>
+          <span>Türkiye Çapında Üretim Ağı</span>
+        </div>
+        <div class="stat-item">
+          <strong>%100</strong>
+          <span>Kaynak Kod Sahipliği</span>
+        </div>
+        <div class="stat-item">
+          <strong>0</strong>
+          <span>Dış Bulut Bağımlılığı</span>
+        </div>
+      </div>
+    </section>
+    <section class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">Bağımsızlık Göstergeleri</span>
+          <h2 class="section-title">Temel Yerlilik Oranlarımız</h2>
+          <p class="section-desc">
+            Tasarımdan yazılıma ve alt sistem entegrasyonuna kadar yerli katkı hedeflerimizi
+            her yeni üretim döneminde yukarı taşıyoruz.
+          </p>
+        </div>
+
+        <div class="grid-4">
+          <article class="ring-card">
+            <div class="ring-gauge crimson" style="--oran: 84;">
+              <span class="ring-value">%84</span>
+            </div>
+            <h3>Genel Yerlilik</h3>
+            <p>Tüm kara araçları ve görev sistemlerinde ortalama yerli katkı oranı.</p>
+          </article>
+
+          <article class="ring-card">
+            <div class="ring-gauge olive" style="--oran: 100;">
+              <span class="ring-value">%100</span>
+            </div>
+            <h3>Yazılım &amp; AI</h3>
+            <p>BİLGE-EDGE ve GÖZ-SIM algoritmalarında tamamen özgün yerli kaynak kod.</p>
+          </article>
+
+          <article class="ring-card">
+            <div class="ring-gauge crimson" style="--oran: 92;">
+              <span class="ring-value">%92</span>
+            </div>
+            <h3>Tasarım Gücü</h3>
+            <p>Gövde, modüler kule altyapısı ve sistem mimarisinde yerli mühendislik.</p>
+          </article>
+
+          <article class="ring-card">
+            <div class="ring-gauge olive" style="--oran: 78;">
+              <span class="ring-value">%78</span>
+            </div>
+            <h3>Alt Sistem &amp; Mekanik</h3>
+            <p>Süspansiyon, muhafaza ve bağlantı gruplarında yurt içi üretim payı.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+    <section class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">Platform Raporu</span>
+          <h2 class="section-title">Sistem Bazlı Yerli Katkı Dağılımı</h2>
+          <p class="section-desc">
+            Kara araçlarımız ve yapay zekâ platformlarımızdaki güncel millileştirme oranları.
+          </p>
+        </div>
+
+        <div class="progress-layout">
+          <div class="progress-panel">
+            <div class="progress-row">
+              <div class="progress-label">
+                <strong>BİLGE-EDGE (Çevrimdışı Yapay Zeka)</strong>
+                <span>%100</span>
+              </div>
+              <div class="progress-track">
+                <div class="progress-fill" style="--doluluk: 100%;"></div>
+              </div>
+            </div>
+
+            <div class="progress-row">
+              <div class="progress-label">
+                <strong>GÖZ-SIM (Sanal Test ve Simülasyon)</strong>
+                <span>%98</span>
+              </div>
+              <div class="progress-track">
+                <div class="progress-fill" style="--doluluk: 98%;"></div>
+              </div>
+            </div>
+
+            <div class="progress-row">
+              <div class="progress-label">
+                <strong>İKA-X (İnsansız Kara Aracı)</strong>
+                <span>%90</span>
+              </div>
+              <div class="progress-track">
+                <div class="progress-fill" style="--doluluk: 90%;"></div>
+              </div>
+            </div>
+
+            <div class="progress-row">
+              <div class="progress-label">
+                <strong>MK-II 6x6 (Taktik Tekerlekli)</strong>
+                <span>%86</span>
+              </div>
+              <div class="progress-track">
+                <div class="progress-fill" style="--doluluk: 86%;"></div>
+              </div>
+            </div>
+
+            <div class="progress-row">
+              <div class="progress-label">
+                <strong>SİPER 8x8 (Ağır Sınıf Zırhlı)</strong>
+                <span>%82</span>
+              </div>
+              <div class="progress-track">
+                <div class="progress-fill" style="--doluluk: 82%;"></div>
+              </div>
+            </div>
+
+            <div class="progress-row">
+              <div class="progress-label">
+                <strong>KALE (Paletli Muharebe Aracı)</strong>
+                <span>%79</span>
+              </div>
+              <div class="progress-track">
+                <div class="progress-fill" style="--doluluk: 79%;"></div>
+              </div>
+            </div>
+          </div>
+
+          <aside class="roadmap-box">
+            <span class="section-kicker">2026&ndash;2028 Hedefleri</span>
+            <h3>Öncelikli Millileştirme Alanları</h3>
+            <p>
+              Üretim zincirinde yurt dışı kaynaklı kalan son kritik bileşenler için yeni
+              tedarikçi ve Ar-Ge iş birlikleri yürütüyoruz.
+            </p>
+            <ul class="priority-list">
+              <li>
+                <strong>Gömülü İşlem Kartları</strong>
+                <span>Zorlu sıcaklığa dayanıklı yüksek hızlı kart üretimi</span>
+              </li>
+              <li>
+                <strong>Termal &amp; Akustik Sensörler</strong>
+                <span>Pasif tehdit algılama için yerli sensör dizileri</span>
+              </li>
+              <li>
+                <strong>Ağır Hizmet Palet ve Yürür Aksam</strong>
+                <span>KALE ailesi için özel alaşımlı aşınma parçaları</span>
+              </li>
+            </ul>
+          </aside>
+        </div>
+      </div>
+    </section>
+    <section class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">Üretim Mimarisi</span>
+          <h2 class="section-title">3 Katmanlı Tedarik Ağı</h2>
+          <p class="section-desc">
+            Ana platform entegrasyonundan yenilikçi girişimlere kadar birlikte büyüyen
+            güçlü bir iş birliği yapısı.
+          </p>
+        </div>
+
+        <div class="grid-3">
+          <article class="tier-card">
+            <span class="tier-tag">Seviye 1</span>
+            <h3>Stratejik Alt Sistemler</h3>
+            <p>
+              Araçların temel performansını ve koruma seviyesini belirleyen kritik modüllerin
+              tasarımı ve doğrulaması bu katmanda yer alır.
+            </p>
+            <ul class="tier-list">
+              <li>Güç paketi ve aktarma grupları</li>
+              <li>Balistik ve mayın koruma kitleri</li>
+              <li>Araç görev bilgisayarı donanımları</li>
+            </ul>
+          </article>
+
+          <article class="tier-card">
+            <span class="tier-tag olive">Seviye 2</span>
+            <h3>Hassas İmalat &amp; Elektronik</h3>
+            <p>
+              Seri üretim hızını ve kalite sürekliliğini sağlayan uzmanlaşmış yerli sanayi
+              işletmeleriyle çalışılır.
+            </p>
+            <ul class="tier-list">
+              <li>CNC metal işleme ve kaynaklı gövde parçaları</li>
+              <li>Askeri standartta kablo demetleme ve PCB dizgi</li>
+              <li>Sensör muhafazaları ve bağlantı aparatları</li>
+            </ul>
+          </article>
+
+          <article class="tier-card">
+            <span class="tier-tag">Seviye 3</span>
+            <h3>KOBİ, Akademi &amp; Ar-Ge</h3>
+            <p>
+              Yeni teknolojilerin hızla prototiplenmesi için üniversiteler ve teknopark
+              girişimleriyle ortak projeler yürütülür.
+            </p>
+            <ul class="tier-list">
+              <li>Yapay zekâ model eğitimi ve veri seti testleri</li>
+              <li>Malzeme dayanım ve simülasyon analizleri</li>
+              <li>Yenilikçi alt bileşen prototipleme</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+    <section class="section section-olive">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">Açık Çağrılar</span>
+          <h2 class="section-title">Tedarik ve İş Birliği Alanları</h2>
+          <p class="section-desc">
+            Yetkinlik alanınıza göre aktif çağrılarımızı inceleyip ön başvuru yapabilirsiniz.
+          </p>
+        </div>
+
+        <div class="grid-3">
+          <article class="supply-card">
+            <div class="supply-top">
+              <h3>Mekanik &amp; Zırh</h3>
+              <span class="status-pill">Aktif Ağ</span>
+            </div>
+            <p>Özel alaşım sac büküm, hassas talaşlı imalat ve titreşim sönümleme parçaları.</p>
+          </article>
+
+          <article class="supply-card">
+            <div class="supply-top">
+              <h3>Elektronik Kart</h3>
+              <span class="status-pill urgent">Öncelikli Alım</span>
+            </div>
+            <p>Endüstriyel ve askeri sınıf baskı devre üretimi, kaplama ve test hizmetleri.</p>
+          </article>
+
+          <article class="supply-card">
+            <div class="supply-top">
+              <h3>Sensör &amp; Optik</h3>
+              <span class="status-pill urgent">Açık Çağrı</span>
+            </div>
+            <p>Termal kamera modülleri, akustik algılayıcılar ve çevresel ölçüm üniteleri.</p>
+          </article>
+
+          <article class="supply-card">
+            <div class="supply-top">
+              <h3>Yazılım &amp; AI</h3>
+              <span class="status-pill">Ortak Proje</span>
+            </div>
+            <p>Gömülü yazılım doğrulama, veri işleme ve GÖZ-SIM sahne geliştirme desteği.</p>
+          </article>
+
+          <article class="supply-card">
+            <div class="supply-top">
+              <h3>Kablo &amp; Güç</h3>
+              <span class="status-pill">Aktif Ağ</span>
+            </div>
+            <p>Yüksek akım konnektörleri, koruyucu kılıflı kablaj ve taşınabilir batarya grupları.</p>
+          </article>
+
+          <article class="supply-card">
+            <div class="supply-top">
+              <h3>Test &amp; Lojistik</h3>
+              <span class="status-pill">Açık Çağrı</span>
+            </div>
+            <p>Çevre koşulları testi, kalibrasyon, yedek parça depolama ve saha lojistiği.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+    <section class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">Katılım Yolu</span>
+          <h2 class="section-title">Onaylı Tedarikçi Olma Süreci</h2>
+          <p class="section-desc">
+            Dört şeffaf adımda değerlendirme sürecini tamamlayarak üretim zincirimize
+            katılabilirsiniz.
+          </p>
+        </div>
+
+        <div class="process-grid">
+          <article class="process-step">
+            <div class="step-num">01</div>
+            <h3>Ön Başvuru</h3>
+            <p>İletişim formunda &ldquo;İş Birliği ve Tedarik&rdquo; başlığını seçerek firma tanıtımınızı iletin.</p>
+          </article>
+
+          <article class="process-step">
+            <div class="step-num">02</div>
+            <h3>Yetkinlik İncelemesi</h3>
+            <p>Üretim kapasitesi, kalite belgeleri ve geçmiş proje deneyimleri teknik ekibimizce incelenir.</p>
+          </article>
+
+          <article class="process-step">
+            <div class="step-num">03</div>
+            <h3>Numune Testi</h3>
+            <p>Pilot parça veya yazılım modülü GÖZ-SIM ve saha dayanım kriterlerinde doğrulanır.</p>
+          </article>
+
+          <article class="process-step">
+            <div class="step-num">04</div>
+            <h3>Havuz Kaydı</h3>
+            <p>Başarıyla geçen firmalar uzun dönemli GÖZ-DAĞ onaylı tedarikçi havuzuna eklenir.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+    <section class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">Merak Edilenler</span>
+          <h2 class="section-title">Tedarikçi Sıkça Sorulan Sorular</h2>
+        </div>
+
+        <div class="accordion">
+          <details class="accordion-item" open>
+            <summary class="accordion-summary">
+              <span>Küçük ölçekli KOBİ veya üniversite girişimleri başvurabilir mi?</span>
+              <span class="accordion-meta">Genel</span>
+            </summary>
+            <div class="accordion-body">
+              <p>
+                Evet. Özellikle yenilikçi sensör, gömülü yazılım, prototipleme ve simülasyon
+                alanlarında çalışan genç girişimler ve akademi ekipleri Seviye 3 iş birliği
+                kapsamında değerlendirilir.
+              </p>
+            </div>
+          </details>
+
+          <details class="accordion-item">
+            <summary class="accordion-summary">
+              <span>Başvuruda hangi kalite belgeleri önceliklidir?</span>
+              <span class="accordion-meta">Kalite</span>
+            </summary>
+            <div class="accordion-body">
+              <p>
+                Temel kalite yönetim sistemleri (ör. ISO 9001 benzeri süreç disiplini) tercih
+                sebebidir. Belgesi hazırlık aşamasında olan firmalar da pilot değerlendirme
+                programına alınabilir.
+              </p>
+            </div>
+          </details>
+
+          <details class="accordion-item">
+            <summary class="accordion-summary">
+              <span>Paylaşılan teknik çizim ve bilgiler nasıl korunur?</span>
+              <span class="accordion-meta">Gizlilik</span>
+            </summary>
+            <div class="accordion-body">
+              <p>
+                Tüm ön görüşmeler ve numune paylaşımları karşılıklı gizlilik sözleşmesi
+                kapsamında, çevrimdışı güvenli belge paylaşım yöntemleriyle yürütülür.
+              </p>
+            </div>
+          </details>
+        </div>
+      </div>
+    </section>
+    <section class="cta-band">
+      <div class="container cta-inner">
+        <h2>Yerli Üretim Zincirine Katılmaya Hazır mısınız?</h2>
+        <p>
+          Üretim yetkinliğinizi paylaşmak veya açık çağrılarımız hakkında bilgi almak için
+          İletişim formunda &ldquo;İş Birliği ve Tedarik&rdquo; seçeneğini seçebilirsiniz.
+        </p>
+        <a href="iletisim.html" class="btn btn-outline">Tedarik Ön Başvurusu Yap</a>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <a href="index.html" class="logo">
+            <img src="images/logo.png" alt="GÖZ-DAĞ logosu" class="logo-mark">
+            <span class="logo-text">
+              <strong>GÖZ-DAĞ</strong>
+              <span>SAVUNMA TEKNOLOJİLERİ</span>
+            </span>
+          </a>
+          <p>
+            Yerli mühendislik gücüyle zırhlı kara platformları, otonom sistemler ve
+            çevrimdışı yapay zekâ çözümleri geliştiren savunma teknolojileri kuruluşu.
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h4>Hızlı Menü</h4>
+          <ul>
+            <li><a href="index.html">Ana Sayfa</a></li>
+            <li><a href="hakkimizda.html">Hakkımızda</a></li>
+            <li><a href="sistemler.html">Araçlar</a></li>
+            <li><a href="teknoloji.html">Teknoloji &amp; Ar-Ge</a></li>
+            <li><a href="kariyer.html">Kariyer</a></li>
+            <li><a href="tedarik.html">Tedarik</a></li>
+            <li><a href="iletisim.html">İletişim</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Platformlar</h4>
+          <ul>
+            <li><a href="sistemler.html#mk2">MK-II 6x6</a></li>
+            <li><a href="sistemler.html#siper">SİPER 8x8</a></li>
+            <li><a href="sistemler.html">KALE Paletli</a></li>
+            <li><a href="sistemler.html#ika-x">İKA-X</a></li>
+            <li><a href="teknoloji.html#bilge-edge">BİLGE-EDGE</a></li>
+            <li><a href="teknoloji.html">GÖZ-SIM</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>İletişim</h4>
+          <ul>
+            <li><a href="iletisim.html">Teknoloji Geliştirme Bölgesi, İstanbul</a></li>
+            <li><a href="mailto:iletisim@gozdagsavunma.com.tr">iletisim@gozdagsavunma.com.tr</a></li>
+            <li><a href="tel:+902120000000">+90 (212) 000 00 00</a></li>
+       </ul>
+       <div class="footer-social-wrap">
+         <span class="footer-social-title">Bizi Takip Edin</span>
+         <div class="footer-social">
+           <a href="https://linkedin.com" target="_blank" rel="noopener" class="social-link" aria-label="LinkedIn">
+             <svg viewBox="0 0 24 24"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/></svg>
+           </a>
+           <a href="https://x.com" target="_blank" rel="noopener" class="social-link" aria-label="X">
+             <svg viewBox="0 0 24 24"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+           </a>
+           <a href="https://instagram.com" target="_blank" rel="noopener" class="social-link" aria-label="Instagram">
+             <svg viewBox="0 0 24 24"><path d="M7.8 2h8.4C19.4 2 22 4.6 22 7.8v8.4a5.8 5.8 0 0 1-5.8 5.8H7.8C4.6 22 2 19.4 2 16.2V7.8A5.8 5.8 0 0 1 7.8 2m-.2 2A3.6 3.6 0 0 0 4 7.6v8.8C4 18.39 5.61 20 7.6 20h8.8a3.6 3.6 0 0 0 3.6-3.6V7.6C20 5.61 18.39 4 16.4 4H7.6m9.65 1.5a1.25 1.25 0 0 1 1.25 1.25A1.25 1.25 0 0 1 17.25 8 1.25 1.25 0 0 1 16 6.75a1.25 1.25 0 0 1 1.25-1.25M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3z"/></svg>
+           </a>
+           <a href="https://youtube.com" target="_blank" rel="noopener" class="social-link" aria-label="YouTube">
+             <svg viewBox="0 0 24 24"><path d="M10 15l5.19-3L10 9v6m11.56-7.83c.13.47.22 1.1.28 1.9.07.8.1 1.49.1 2.09L22 12c0 2.19-.16 3.8-.44 4.83-.25.9-.83 1.48-1.73 1.73-.47.13-1.33.22-2.65.28-1.3.07-2.49.1-3.59.1L12 19c-4.19 0-6.8-.16-7.83-.44-.9-.25-1.48-.83-1.73-1.73-.13-.47-.22-1.1-.28-1.9-.07-.8-.1-1.49-.1-2.09L2 12c0-2.19.16-3.8.44-4.83.25-.9.83-1.48 1.73-1.73.47-.13 1.33-.22 2.65-.28 1.3-.07 2.49-.1 3.59-.1L12 5c4.19 0 6.8.16 7.83.44.9.25 1.48.83 1.73 1.73z"/></svg>
+           </a>
+         </div>
+       </div>
+       <ul style="display:none;">
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>&copy; 2026 GÖZ-DAĞ Savunma Teknolojileri. Tüm hakları saklıdır.</span>
+      </div>
+    </div>
+  </footer>
+
+<a href="#" class="yukari-cik" aria-label="Yukarı çık">&#8593;</a>
+<script src="js/arama.js"></script>
+</html>
